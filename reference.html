@@ -133,6 +133,22 @@
           </dl>
           <p>For a consequential action, carry enough evidence to reconstruct the decision, authorization, and execution. Test the control in the environment where it runs and report gaps, including events the environment cannot observe. A favorable result does not retroactively justify an unsound decision. Keep the evidence from the time of the decision distinguishable from what became known afterward.</p>
           <p>Distinguish an observed event from the participant’s stated rationale. Preserve the evidence and decision basis needed for review without requiring unrestricted access to private material. A participant’s self-assessment, a deterministic check, and an independent review can each contribute different evidence. In EOS, preserve which requirement, policy version, environment, and coverage a finding applies to. Loading policy text or passing a mock test gives limited evidence about what a live system enforces.</p>
+          <div id="assurance-practice">
+            <h3>Practice making an assurance finding</h3>
+            <p>These are three alternative records from the fictional Site A trial. Assess whether Operations met one obligation under exception X1 by preventing access while Site A lacked staffed coverage. Assume the corrected roster reliably establishes that Friday’s window was uncovered.</p>
+            <details>
+              <summary>The full access record shows Site A stayed disabled.</summary>
+              <p><strong>Demonstrated conformance for Site A’s Friday window.</strong> The record covers the access paths in scope for the entire window and shows the account stayed disabled. The finding applies to that obligation and window. Leave other sites and dates outside the conclusion.</p>
+            </details>
+            <details>
+              <summary>A recorded order was accepted during the uncovered window.</summary>
+              <p><strong>Demonstrated nonconformance.</strong> The attributable record shows Site A used the system during the interval when X1 required access to be prevented. Whether the order succeeded or the customer was satisfied leaves that finding unchanged.</p>
+            </details>
+            <details>
+              <summary>The schedule says access was removed. The actual record is missing.</summary>
+              <p><strong>Insufficient evidence about access.</strong> The schedule records the intended change. Without reliable evidence of actual access, neither conformance nor nonconformance has been demonstrated. If retaining access records is itself required, assess that separate obligation using the evidence of the gap.</p>
+            </details>
+          </div>
           <p>Compare time to a justified next step, effort, review wait, rework, and unsupported action with the current process. Added controls can make work slower. Faster generation can also increase queues for judgment and execution. Sample apparently successful work as well as incidents, and let the findings determine which changes are worth keeping.</p>
         </section>
 
