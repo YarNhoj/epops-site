@@ -24,11 +24,13 @@
     <section class="hero reference-hero" aria-labelledby="title">
       <div class="wrap section">
         <h1 id="title">EpOps reference</h1>
-        <p class="lead">Definitions and practices for keeping evidence, meaning, authority, and commitments usable as work moves.</p>
+        <p class="lead">The theory, its seven core areas, and the vocabulary and practices that follow from them.</p>
       </div>
     </section>
     <div class="wrap section reference">
       <nav class="contents" aria-label="On this page">
+        <a href="#theory">What EpOps studies</a>
+        <a href="#core-areas">Seven core areas</a>
         <a href="#terms">Vocabulary</a>
         <a href="#context">Canon and context</a>
         <a href="#reasoning">Inquiry and ARP</a>
@@ -40,6 +42,38 @@
         <a href="#reading">Further reading</a>
       </nav>
       <div class="reference-body">
+        <section id="theory" aria-labelledby="theory-title">
+          <h2 id="theory-title">What EpOps studies</h2>
+          <p><strong>Epistemic</strong> concerns what we know, how we know it, and how far our reasons justify a claim. <strong>Operations</strong> concerns how people and systems carry that knowledge into work. EpOps brings these questions together across an undertaking, from the first observation through interpretation, decision, execution, and correction.</p>
+          <h3>Why compression comes first</h3>
+          <p>People and machines compress information to make it usable. Summaries, categories, status fields, and charts all keep some features of the original and leave others out. Decide what the representation is for before deciding what it can omit. A calendar note can reserve a trainer’s time. An instruction to enable access must carry the authorization and the conditions that govern it. The two purposes give us different tests of fidelity.</p>
+          <p>Suppose a team records a successful test, summarizes it for a decision owner, and uses the decision to make a customer commitment. A summary can preserve the fact that the test succeeded while dropping the fact that the operator needed help. The owner may then authorize work on the assumption that independent use was demonstrated. Each person can follow the procedure they were given while the operation as a whole loses the basis for its commitment.</p>
+          <p>EpOps treats the quality of the source, the fidelity of the transfer, the validity of the reasoning, and the authority to act as separate questions. A faithful summary can carry inaccurate information. Sound reasoning can start from an unreliable input. Approval can permit a limited action while the evidence remains incomplete. A good outcome can follow a poorly justified decision.</p>
+          <h3>How this supports decentralized execution</h3>
+          <p>People can keep execution local when they know the objective, can retrieve the relevant evidence and rules, and have authority to choose a means. An enabling constraint sets a condition the work must meet and leaves the team room to choose how to meet it. A local team can resolve a problem within that mandate. A change to the objective, a risk the team is unauthorized to accept, or an action beyond the mandate goes to the responsible decision owner.</p>
+          <p>Accountability depends on preserving enough of the original basis to review a decision and enough evidence of execution to check it. When a rule changes, revisit affected work in progress and retain the rule and evidence behind earlier decisions. This connects local discretion to governance and correction. The aim is rapid, trusted execution. Its effect on any particular organization depends on evidence from practice.</p>
+          <p>The <a href="index.html#tenets">operating tenets</a> guide behavior. The seven areas below identify what to preserve or assess. The <a href="#frameworks">six EOS pillars</a> belong to a proposed framework for putting these ideas into practice.</p>
+        </section>
+
+        <section id="core-areas" aria-labelledby="core-areas-title">
+          <h2 id="core-areas-title">Seven core areas</h2>
+          <p>Use these areas to examine the same undertaking from different angles. A single handoff can preserve the evidence and still lose its meaning for the next decision.</p>
+          <h3 id="epistemic-fidelity">Epistemic fidelity</h3>
+          <p>Preserve the original meaning, intent, emphasis, and reasoning that matter to the intended purpose as information changes hands or forms. In a game of telephone, different wording can carry the same message. A missing “only after” can change when a person is allowed to act. The shorter version needs to carry enough of the reasoning for its intended reader to understand the conclusion. A later use may need more detail. <a href="#compression">Compression and read-back</a></p>
+          <h3 id="logical-integrity">Logical integrity</h3>
+          <p>Keep conclusions within what their premises and reasoning support. Inspect the question as well as the answer. A person can ask a leading question or substitute a weaker argument for the one offered. An assistant can do the same or affirm a faulty premise. Explore an unsupported conclusion as a hypothesis with the gap stated. Hold an action that depends on it being true until the gap is resolved. <a href="#reasoning">Inquiry and the Anti-Raven Protocol</a></p>
+          <h3 id="knowledge-integrity">Knowledge integrity</h3>
+          <p>Preserve what justifies a claim, its status, and where and when it applies. “The display read 5.2” can remain a faithful observation after discovering that the instrument’s calibration expired. The measurement claim needs review. Keep observations, inferences, hypotheses, validated conclusions, and contested or superseded claims distinguishable. Record permission to use incomplete information separately from what the information supports. <a href="#terms">Evidence and claim status</a></p>
+          <h3 id="context-integrity">Context integrity</h3>
+          <p>Keep the information available for a task relevant, current for its purpose, and sufficient to reason about it. The original problem was how to organize context threads without filling the active window with noise. A relevant contradiction can be more important than pages of accurate background. Canon identifies what has authority, ontology lets us find related things and records, and semantics helps keep their meaning intact. A change of tool, person, or thread calls for recovering the context the undertaking still needs. <a href="#context">Canon, ontology, and semantics</a></p>
+          <h3 id="intent-integrity">Intent integrity</h3>
+          <p>Preserve the objective and material constraints as people delegate and adapt the work. A literal request is sometimes an incomplete expression of the objective. Clarify it when the answer would change the work. Keep the objective, acceptance criteria, authority, and room for local judgment identifiable. Use the stated purpose to check whether an action is authorized and leave private motives unassigned. <a href="#authority">Intent and delegated authority</a></p>
+          <h3 id="decision-integrity">Decision integrity</h3>
+          <p>Keep a decision’s basis recoverable so a reviewer can assess it against what was known or reasonably available at the time. Preserve the material evidence, uncertainty, alternatives, applicable rules, and authority. An on-time delivery confirms the outcome and leaves an unchecked routing assumption open to review. Later evidence can change the next decision while the original record remains available. <a href="#lifecycle">Decisions and corrections</a></p>
+          <h3 id="epistemic-assurance">Epistemic assurance</h3>
+          <p>Assess whether the evidence demonstrates that a specific obligation was fulfilled. Governance sets the obligation and an audit can examine the evidence. The result may be demonstrated conformance, demonstrated nonconformance, or insufficient evidence. An incomplete log can leave actual conduct unresolved while supporting a separate finding about the duty to keep records. EpOps evaluates the basis and conduct of the work. Moral agreement with the objective is a separate judgment. <a href="#assurance">Governance, assurance, and audit</a></p>
+        </section>
+
         <section id="terms" aria-labelledby="terms-title">
           <h2 id="terms-title">Vocabulary</h2>
           <dl class="glossary">
@@ -50,10 +84,15 @@
             <dt>Inference</dt><dd>A conclusion drawn from premises. It can be sensible while remaining uncertain.</dd>
             <dt>Hypothesis</dt><dd>A proposed explanation or claim open to testing. Preserve what would support or contradict it.</dd>
             <dt>Provenance</dt><dd>Where information came from and how it changed. Provenance lets you examine a claim’s basis. The claim still needs assessment.</dd>
+            <dt>Compression</dt><dd>A shorter or less detailed representation of information. Its fidelity depends on whether the intended recipient can recover the meaning, reasoning, and conditions that matter to the purpose. <a href="#compression">See the summary test</a></dd>
+            <dt>Corroboration</dt><dd>Additional evidence that independently supports a claim. Repeating the same report preserves a reference to one source.</dd>
             <dt>Epistemic status</dt><dd>How a claim is currently supported or treated. An observation, hypothesis, validated finding, and contested or superseded claim call for different treatment.</dd>
             <dt>Epistemic integrity</dt><dd>The objective of the discipline. Knowledge, reasoning, intent, and decisions remain assessable throughout the undertaking.</dd>
             <dt>Epistemic comfort</dt><dd>Understanding a situation well enough to exercise independent judgment. One can understand the case, hold a view, and revise it as new evidence arrives.</dd>
             <dt>Epistemic boundary</dt><dd>A difference in what participants can know or responsibly use. Executives may have agreed on a direction that a system cannot yet know because it has not entered the shared record.</dd>
+            <dt>Decision authority</dt><dd>Who may make a choice or authorize an action within a specified scope. Permission to act leaves the evidentiary status of a claim unchanged.</dd>
+            <dt>Epistemic authority</dt><dd>What gives a claim standing as knowledge within a given scope. Its grounds can include evidence, valid reasoning, and a qualified source.</dd>
+            <dt>Delegated discretion</dt><dd>The choices a participant may make to serve an objective within the limits of a mandate.</dd>
             <dt><a href="#debt">Epistemic debt</a></dt><dd>A working term for future effort or exposure when people continue to rely on a claim, rule, or decision whose basis is hard to recover, assess, or update.</dd>
           </dl>
         </section>
