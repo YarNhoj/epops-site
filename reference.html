@@ -60,15 +60,25 @@
         <section id="context" aria-labelledby="context-title">
           <h2 id="context-title">Canon, ontology, and semantics</h2>
           <p><strong>Canon</strong> is versioned material the organization treats as authoritative for a specified use. It may include rules, approved definitions, and validated records. Identify the version, owner, scope, effective date, and status. A newer draft can surface a reason to review the rule. The applicable approved version continues to govern until it changes.</p>
+          <p>A retrieved document can be useful evidence. Treat it as a candidate for Canon only when it is suitable for future reliance, its source is traceable, and the designated authority has accepted it. Keep conflicts and superseded versions visible. Authority over a rule and support for an empirical claim remain separate questions.</p>
           <p><strong>Ontology</strong>, in the domain-model sense, helps distinguish the things being discussed and how they relate. A customer account can contain several sites, each with its own tests and release permission. <strong>Semantics</strong> concerns what the terms mean. “Setup complete” and “authorized for rollout” describe different states even if teams call both “ready.”</p>
           <p>Context integrity originally addressed context threads and the signal-to-noise ratio of an active context window. Keep the source available and retrieve the evidence, rules, and contradictions needed for the task. Canon helps identify what governs. Ontology helps find the relevant things and relationships. Semantics helps preserve meaning as they are assembled. A conversation can end while the work and its obligations continue.</p>
           <p><strong>Compression test.</strong> Unpack a statement before deciding what can be removed. Ask what a competent recipient needs to recover for the intended purpose. Deliberate ambiguity may carry meaning too. Flag a material distinction the representation cannot carry and pause the affected transformation.</p>
+          <h3>Different records serve different purposes</h3>
+          <dl class="glossary">
+            <dt>Canon</dt><dd>What the organization recognizes as authoritative in a given scope and time.</dd>
+            <dt>Memory</dt><dd>Durable learning such as recurring patterns, active constraints, and open questions worth carrying forward.</dd>
+            <dt>Context</dt><dd>The information needed now, assembled from the relevant records and current evidence.</dd>
+            <dt>Logs</dt><dd>Attributable records of events, changes, and findings. A concise memory can omit a superseded conclusion while historical records preserve the earlier decision.</dd>
+            <dt>Tasks</dt><dd>Work and obligations still outstanding, with enough context to resume them.</dd>
+          </dl>
         </section>
 
         <section id="reasoning" aria-labelledby="reasoning-title">
           <h2 id="reasoning-title">Inquiry and the Anti-Raven Protocol</h2>
           <p>The <strong>Anti-Raven Protocol (ARP)</strong> is a proposed two-way reasoning protocol. It began as a safeguard against a user leading a machine toward a distorted conclusion and developed toward a shared discipline. Users and assistants can both smuggle assumptions into questions or affirm weak arguments. Challenge the premise, name what remains unsupported, and state what would change the conclusion.</p>
           <p>Ask “What evidence shows the policy caused the decline?” before answering “Why did the policy work?” If the cause is uncertain, explore competing explanations as hypotheses. When an action depends on one being true, stop that action until the gap is resolved.</p>
+          <p>Scale the depth of inquiry to the stakes. A routine, reversible action may need a quick premise check. A consequential decision may warrant credible alternatives, counterevidence, and independent consultation. The applicable obligations remain in force at either depth.</p>
           <p>EpOps can evaluate whether the evidence and reasoning support a claim while leaving the organization’s objectives and moral choices visible for separate judgment. Reliable reasoning can still start with inaccurate inputs. Evidence of one process working does not establish the mechanism that made it work.</p>
           <p>Epistemic discovery is an adjacent idea in development. Observe how work actually happens, build an explanation, test it, then refine it before optimizing. The formal process and a trusted operator’s quiet workaround may tell different parts of the story. Preserve the observation or argument that changed your view, so someone else can see why the earlier view shifted.</p>
         </section>
@@ -103,6 +113,7 @@
             <dt>Insufficient evidence</dt><dd>The available evidence supports neither determination. Finding no violation is insufficient to establish conformance.</dd>
           </dl>
           <p>For a consequential action, carry enough evidence to reconstruct the decision, authorization, and execution. Test the control in the environment where it runs and report gaps, including events the environment cannot observe. A favorable result does not retroactively justify an unsound decision. Keep the evidence from the time of the decision distinguishable from what became known afterward.</p>
+          <p>Distinguish an observed event from the participant’s stated rationale. Preserve the evidence and decision basis needed for review without requiring unrestricted access to private material. A participant’s self-assessment, a deterministic check, and an independent review can each contribute different evidence. In EOS, preserve which requirement, policy version, environment, and coverage a finding applies to. Loading policy text or passing a mock test gives limited evidence about what a live system enforces.</p>
           <p>Compare time to a justified next step, effort, review wait, rework, and unsupported action with the current process. Added controls can make work slower. Faster generation can also increase queues for judgment and execution. Sample apparently successful work as well as incidents, and let the findings determine which changes are worth keeping.</p>
         </section>
 
@@ -110,11 +121,20 @@
           <h2 id="frameworks-title">EOS, ARP, and the Envoy</h2>
           <dl class="glossary">
             <dt>EpOps</dt><dd>The proposed discipline. People can practice it with or without AI.</dd>
-            <dt>EOS</dt><dd>The proposed Epistemic Operations System, a portable governance and assurance framework for human–AI work. The six EOS pillars are interaction integrity, epistemic integrity, operational accountability, continuity, portability, and context integrity. Assurance applies across the six.</dd>
+            <dt>EOS</dt><dd>The proposed Epistemic Operations System, a portable governance and assurance framework for human–AI work. Assurance applies across its six pillars.</dd>
             <dt>ARP</dt><dd>An interaction and reasoning protocol used within EOS. See <a href="#reasoning">inquiry and ARP</a>.</dd>
             <dt>AI Envoy</dt><dd>A proposed human practitioner who helps preserve meaning and reasoning across human–AI boundaries. Advisers can surface conflicts or assess conformance. Decision authority and the ownership of Canon follow the organization’s governance.</dd>
             <dt>EOS v1</dt><dd>A reference implementation. A specification states intended behavior. Verification establishes what an implementation actually does within measured coverage.</dd>
           </dl>
+          <h3>Six pillars in the EOS specification</h3>
+          <ul>
+            <li><strong>Interaction integrity.</strong> Clarify material ambiguity, respect scope, distinguish request from permission and capability, and preserve agreed content during revision.</li>
+            <li><strong>Epistemic integrity.</strong> Separate observations and assumptions from validated claims, apply ARP to material reasoning, and preserve meaning and uncertainty during transformations.</li>
+            <li><strong>Operational accountability.</strong> Keep material actions attributable, distinguish observed events from reported rationale, and preserve gaps and corrections in the record.</li>
+            <li><strong>Continuity.</strong> Carry intent, rationale, evidence, disagreements, and outstanding obligations across sessions. A fresh session should be able to recover what governs the work.</li>
+            <li><strong>Portability.</strong> Keep obligations separate from the interface, model, and execution environment. Expose differences in what each environment can observe or enforce.</li>
+            <li><strong>Context integrity.</strong> Select context by relevance, scope, and authority. Detect degradation and preserve governing obligations during refreshes and handoffs.</li>
+          </ul>
           <p>Models, harnesses, and interfaces can change. Common obligations should survive a change of technology or participant. Replaceable components can satisfy those obligations using native capabilities. Oversight remains proportional to the scope and stakes of the operation.</p>
           <p>Access to more capable tools can let inexperienced people produce more complex work. They still need a way to learn how to review it and a competent person to consult when the task exceeds their experience. The Envoy discussion considers qualifications demonstrated through practice. Certification remains a proposal.</p>
         </section>
