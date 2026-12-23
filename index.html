@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Epistemic Operations (EpOps): Foundational Concept</title>
+  <meta name="description" content="The foundations of Epistemic Operations and how knowledge, reasoning, intent, and decisions retain their integrity through human and AI work.">
+  <title>Epistemic Operations (EpOps) | Foundations and reference</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -34,16 +35,25 @@
           <li><a href="#outstanding-questions">14. Intellectual Honesty and Outstanding Questions</a></li>
           <li><a href="#foundational-position">15. Foundational Position</a></li>
       </ul>
+      <details class="area-index">
+        <summary>Jump to a core area</summary>
+        <ul>
+          <li><a href="#epistemic-fidelity">Epistemic fidelity</a></li>
+          <li><a href="#logical-integrity">Logical integrity</a></li>
+          <li><a href="#knowledge-integrity">Knowledge integrity</a></li>
+          <li><a href="#context-integrity">Context integrity</a></li>
+          <li><a href="#intent-integrity">Intent integrity</a></li>
+          <li><a href="#decision-integrity">Decision integrity</a></li>
+          <li><a href="#epistemic-assurance">Epistemic assurance</a></li>
+        </ul>
+      </details>
     </nav>
     <article>
       <section aria-labelledby="origin-and-motivation">
         <h2 id="origin-and-motivation">1. Origin and Motivation</h2>
-        <p>Much of contemporary AI development is focused on increasing the capabilities of artificial intelligence. This includes autonomous execution, agent orchestration, persistent memory, context management, tool utilization and the ability to perform increasingly complex tasks with decreasing human intervention.</p>
-        <p>However, increasing the capability of a system does not necessarily increase the integrity of its operations.</p>
-        <p>An AI system capable of performing 100 consecutive operations autonomously may amplify an error introduced during its third operation. Greater execution capability does not inherently resolve defective reasoning, unsupported assumptions, misinterpreted intent or the gradual degradation of information.</p>
-        <p>An agent can be operationally healthy, secure, performant and technically successful while producing an epistemically defective outcome.</p>
-        <p>This creates a distinction between the ability to perform work and the ability to preserve the integrity of the undertaking.</p>
-        <p>Epistemic Operations is a proposed discipline intended to address that distinction.</p>
+        <p>Work can run as designed and still carry an unsupported assumption, an outdated rule, or a misunderstanding of the objective into a consequential decision. Consider a rollout where “setup complete,” “demonstration complete,” and “approved for release” all become “ready.” Each team may have reported its work accurately. The next team can read the combined status as permission to make a promise nobody authorized.</p>
+        <p>AI increases the number of operations a system can perform with little human intervention. An error in the third step of a hundred-step operation can propagate through the remaining steps even when the agent is secure, reliable, and technically successful. The same problem exists in human handoffs. The whole operation sets the pace at which an organization can execute work and observe its effects. Faster parts can increase the load on the rest, and repeated changes of course can prevent the organization from learning whether a decision worked.</p>
+        <p>Epistemic Operations addresses the gap between execution capability and the integrity of the undertaking. Its operating aim is <strong>rapid, trusted, decentralized execution</strong>. People closest to the work should have the objective, relevant evidence, and authority to act within defined limits. Others should be able to see why they acted, challenge what needs review, and correct commitments when facts or rules change. The <a href="#governance-principles">governance principles</a> describe how local discretion is intended to work.</p>
       </section>
       <section aria-labelledby="definition">
         <h2 id="definition">2. Definition of Epistemic Operations</h2>
@@ -63,6 +73,8 @@
         </ul>
         <p>Epistemic Operations treats these as operational problems requiring explicit governance, methodologies, assurance mechanisms and professional responsibilities.</p>
         <p>Its objective is epistemic integrity throughout an undertaking, rather than merely the correctness of an isolated output.</p>
+        <p><strong>Epistemic observation</strong> asks what is happening, including how people and conventions shape the way a process actually works. An initial assumption can guide where to look. Observation can show where it fails. Return to observation after acting so the organization can learn what changed. Organizational objectives can guide the inquiry while the standard for establishing a claim stays the same whichever conclusion emerges.</p>
+        <p><strong>Epistemic comfort</strong> is the proposed idea of understanding a situation well enough to exercise independent judgment and revise it as evidence changes. How to distinguish that condition from premature closure remains an <a href="#outstanding-questions">open question</a>.</p>
       </section>
       <section aria-labelledby="related-disciplines">
         <h2 id="related-disciplines">3. Relationship to Existing Technology Disciplines</h2>
@@ -80,6 +92,7 @@
         </table>
         <p>EpOps is a cross-cutting discipline applicable wherever humans and AI participate in intellectual or operational work.</p>
         <p>The distinction is not that existing disciplines disregard integrity. Rather, EpOps makes epistemic integrity the primary object of operational governance and assurance.</p>
+        <p>Existing methods remain useful. Unit tests can keep checking deterministic software behavior. Some evaluations may need acceptable ranges where output varies, and some questions need new checks. Exploratory testing and chaos engineering suggest ways to probe a workflow for weaknesses. An EpOps assessment follows the consequential claim or decision across the points where those methods and teams meet.</p>
       </section>
       <section aria-labelledby="core-areas">
         <h2 id="core-areas">4. Core Areas of Epistemic Operations</h2>
@@ -88,10 +101,12 @@
         <p>Epistemic fidelity is not synonymous with brevity or compression. The objective is the smallest sufficient representation that preserves the full material meaning, including the reasoning, assumptions, qualifications and relationships necessary to understand it.</p>
         <p>A summary can be factually accurate while still violating epistemic fidelity by removing the reasoning that makes its conclusions meaningful.</p>
         <p>Fidelity and accessibility are related but distinct requirements.</p>
+        <p><strong>Compression</strong> means using a shorter or less detailed representation. Judge it by the intended purpose. In a game of telephone, people can change the wording and still carry the intended meaning, emphasis, and conditions. “Send the draft after approval” fails as an instruction if the next person receives only “Send the draft.” A useful test is to unpack the source, identify what the recipient must be able to recover, then shorten it. Ask a fresh reader what they would do and why. Repeated explanation may expose a poor compression or a gap in assumed knowledge. Deliberately open meaning can also be material.</p>
         <h3 id="logical-integrity">Logical Integrity</h3>
         <p>Identifying and addressing logical fallacies, unsupported assumptions, contradictions, cognitive biases and defective reasoning.</p>
         <p>Logical integrity applies to both humans and artificial intelligence. Human authority does not make human reasoning inherently correct.</p>
         <p>An AI system should not knowingly propagate defective reasoning merely because doing so satisfies the immediate expectations of its human operator.</p>
+        <p>A question such as “Why did the policy work?” presupposes that it worked. An assistant’s expression of approval can steer a person just as a leading question can steer the assistant. The <a href="#arp">Anti-Raven Protocol</a> makes the check reciprocal. An unsupported explanation can remain a hypothesis with its gap visible. Hold an action that depends on it being true until that gap is resolved. When better reasoning changes the basis for earlier conclusions, revisit the affected conclusions and record what changed.</p>
         <h3 id="knowledge-integrity">Knowledge Integrity</h3>
         <p>Establishing what justifies treating information as knowledge and preserving the distinction between:</p>
         <ul>
@@ -105,25 +120,32 @@
         </ul>
         <p>Knowledge must retain its provenance, epistemic status, applicability, uncertainty and temporal validity.</p>
         <p>Authoritative information is not necessarily permanently true.</p>
+        <p>“The display read 5.2” records an observation. “The object measures 5.2” adds a claim about what the instrument established. Calibration and the conditions of the measurement matter to that claim. Where appropriate, ask what another person can verify or reproduce, and what contrary evidence would justify revising the conclusion. A metric can remain useful for one claim while giving weak support for another. A growing sales pipeline can show increased activity while its historical conversion rate needs a new basis for forecasting.</p>
         <h3 id="context-integrity">Context Integrity</h3>
         <p>Ensuring that the information environment in which reasoning occurs remains suitable for the undertaking.</p>
         <p>A larger context window does not necessarily produce better reasoning. Irrelevant information, contradictions, obsolete assumptions, excessive conversation history and repeated transformations can degrade the effective signal-to-noise ratio.</p>
         <p>Context integrity requires deliberate information selection, classification, prioritization, degradation assessment and reconstitution.</p>
         <p>A conversation is a temporary interface to an intellectual undertaking, not necessarily the authoritative representation of that undertaking.</p>
         <p>The conversation is expendable. The knowledge, reasoning, intent and obligations it contains are not.</p>
+        <p>When a working thread can no longer surface current evidence and contradictions, refresh it from the relevant records. Some material can remain outside the active window when participants know where to retrieve it and can do so in time. Local context can help someone act without becoming shared memory or an organization-wide rule.</p>
+        <p id="canon"><strong>Canon</strong> is the material an organization treats as authoritative for a defined use. Identify the owner, version, applicable scope, and effective date. A retrieved document may be useful evidence, and a newer draft may justify reviewing a rule. Promotion into Canon requires an authorized decision. Keep the current rule distinguishable from candidates and superseded versions. One open question is which decision records belong in Canon and which should remain linked to it.</p>
+        <p><strong>Ontology</strong> identifies the kinds of things the work concerns and how they relate. <strong>Semantics</strong> concerns what the terms mean in use. An account can contain several sites, each with its own tests and release permission. That distinction helps retrieve the right record. Shared vocabulary keeps “ready for testing” from being read as “authorized to launch.” The principle of starting from shared vocabulary is credited to Dave Rollo.</p>
         <h3 id="intent-integrity">Intent Integrity</h3>
         <p>Preserving the relationship between the human's actual objective and the work being performed.</p>
         <p>A request is not necessarily a complete expression of intent. Successful execution of a literal request may still fail to accomplish the intended objective.</p>
         <p>Intent integrity requires distinguishing objectives, constraints, acceptance criteria, authorization and delegated discretion.</p>
+        <p>Commander’s intent gives people an objective they can preserve when circumstances change. If the objective is unclear, ask. A person can serve a stated purpose within documented permissions without assigning a private motive to anyone. Ownership, access, and decision authority each need to be explicit. The proposal for intent-aware access asks how to check what a person may use for the declared purpose while preserving the applicable access controls.</p>
         <h3 id="decision-integrity">Decision Integrity</h3>
         <p>Preserving the relationship between evidence, reasoning, uncertainty, alternatives and the decisions ultimately made.</p>
         <p>A favorable outcome does not retroactively justify defective reasoning. Similarly, a justified decision can produce an unfavorable outcome.</p>
         <p>Decision integrity concerns the quality and justification of the decision-making process, not exclusively its eventual result.</p>
+        <p>Record what the decision owner knew, which rule governed, what alternatives were available, and why the decision was taken. If Canon determines the choice despite contrary reasoning, keep both visible. Preserve the original record when later evidence changes the next action. Name the expected time horizon for observing effects so a review can distinguish an early signal from a mature result.</p>
         <h3 id="epistemic-assurance">Epistemic Assurance</h3>
         <p>Establishing whether the obligations of Epistemic Operations have actually been fulfilled.</p>
         <p>Governance defines what should happen. Assurance evaluates whether it happened. Auditing provides a mechanism for examining the available evidence.</p>
         <p>Governance without auditability is an assertion of compliance, not evidence of compliance.</p>
         <p>Assurance must distinguish demonstrated conformance, demonstrated nonconformance and insufficient evidence. The absence of a detected violation is not proof of compliance.</p>
+        <p>Findings attach to a specified obligation, scope, and period. A complete record showing that access stayed disabled during an unstaffed window can establish conformance for that window. A recorded transaction during the same window can establish a violation. A schedule showing access was meant to be disabled leaves actual access unverified. Missing records may support a separate finding if retention was itself an obligation. Independent review and a check after repairs strengthen the basis for accepting only the paths actually tested.</p>
       </section>
       <section aria-labelledby="ai-envoy">
         <h2 id="ai-envoy">5. The AI Envoy</h2>
@@ -144,6 +166,8 @@
         <p>The Envoy is not necessarily responsible for personally performing every operation. The role concerns establishing and preserving the conditions under which those operations can be performed reliably.</p>
         <p>The Envoy must also preserve epistemic neutrality. Organizational objectives, personal preferences and agent mandates may influence priorities, but they must not determine what is represented as true.</p>
         <p>The AI Envoy is a proposed professional discipline and role, not a claim that these responsibilities are entirely absent from existing professions.</p>
+        <p>An <strong>epistemic boundary</strong> arises when participants have different access to the knowledge needed to understand or act. Executives may agree on a new direction before writing it into a source an AI system can use. An Envoy may need authorized access to otherwise restricted information to convey its relevant effect while respecting disclosure limits. The Envoy can help set up procedures that identify conflicts and preserve evidence. The authority to resolve conflicts, amend Canon, and make business decisions belongs to the designated owners.</p>
+        <p>Independence of judgment has a practical institutional dimension. A third-party role and compensation that supports neutrality are proposals. A qualification process could assess demonstrated practice and hold a founder to the same standard as any other practitioner.</p>
       </section>
       <section aria-labelledby="eos">
         <h2 id="eos">6. The Epistemic Operations System (EOS)</h2>
@@ -177,6 +201,9 @@
           <li>Auditing and conformance assessment.</li>
         </ul>
         <p>EOS defines the obligations of participating systems without unnecessarily prescribing the underlying mechanisms through which those obligations are fulfilled.</p>
+        <h3 id="arp">The Anti-Raven Protocol</h3>
+        <p><strong>ARP</strong> is a proposed protocol for protecting both sides of a reasoning exchange from misleading premises, unwarranted affirmation, and suppressed uncertainty. An implementation can vary the depth of review with the stakes while keeping foundational obligations in force. Repeated overrides should be visible. They may reveal material context the system cannot access, and give a reviewer a reason to investigate before changing a rule.</p>
+        <p>The pillars should be independently changeable where practical. Updating reasoning rules should leave room to keep existing integrations, and the obligation to record consequential actions applies across participating agents. A Chief of Staff or another way of coordinating agents can be a local design choice.</p>
       </section>
       <section aria-labelledby="relationships">
         <h2 id="relationships">7. The Relationship Between EpOps, the Envoy and EOS</h2>
@@ -197,6 +224,7 @@
         <p>An organization can implement EOS without formally establishing the AI Envoy role.</p>
         <p>Other frameworks could emerge to support Epistemic Operations, and EOS could eventually be superseded by a better implementation without invalidating the discipline itself.</p>
         <p>Epistemic Operations is therefore the broader intellectual proposition. EOS is one attempt to operationalize it.</p>
+        <p>A workspace can use EpOps to guide a starting set of requirements and leave room to load EOS or another governance framework. ARP can make an Envoy’s reasoning obligations legible to other participants. The same interface can be used with different harnesses and governance configurations, provided the environment can show which obligations apply and what it can enforce.</p>
       </section>
       <section aria-labelledby="technology-independence">
         <h2 id="technology-independence">8. Technology Independence</h2>
@@ -208,30 +236,37 @@
         <p>EOS should leverage native harness capabilities where appropriate rather than unnecessarily compete with them.</p>
         <p>If a harness provides superior memory management, EOS should define the requirements that memory management must satisfy. If a harness provides independent auditing, EOS should define what must be audited.</p>
         <p>The model is replaceable. The harness is replaceable. The context window is disposable. The governed information environment is what persists.</p>
+        <p>A practical portability test is whether people can recover their method, authorized records, and useful project boundaries in a fresh environment. Carry the methodology separately from organization-specific state. Different tools may represent project scopes differently, while the appropriate skills, context, and access boundaries should remain identifiable. Test whether a required utility actually runs in each supported setup. Installing it or asking the model to use it establishes less than observing it in use.</p>
       </section>
       <section aria-labelledby="governance-principles">
         <h2 id="governance-principles">9. Operational Governance Principles</h2>
-        <p>Several foundational principles underpin this formulation of Epistemic Operations.</p>
+        <p>Shared intent and enabling constraints are the basis for local discretion. Specify the objective, risks and decisions reserved for others, and evidence the team needs to leave. Within that mandate, the team can choose its method. This draws on intent-based leadership, shared consciousness and empowered execution, decentralized command, and DevOps practice.</p>
         <h3 id="human-authority-is-not-epistemic-authority">Human Authority Is Not Epistemic Authority</h3>
         <p>Humans retain decision-making authority within applicable organizational and security boundaries.</p>
         <p>However, authority to make a decision does not establish the correctness of the reasoning behind it.</p>
+        <p>An authorized owner can accept a limited risk with incomplete information. Record the evidence gap and the scope of the permission separately.</p>
         <h3 id="obligation-survives-inconvenience">Obligation Survives Inconvenience</h3>
         <p>Governance obligations should not silently disappear because fulfilling them becomes inconvenient, computationally expensive or operationally difficult.</p>
         <p>Limitations must be disclosed, and exceptions must be identifiable.</p>
+        <p>When the normal check becomes difficult, disclose what cannot be verified and use the applicable exception process. A proposed improvement can be developed and tested separately. The authorized owner decides when it enters ordinary work.</p>
         <h3 id="stop-transforming-and-escalate">Stop Transforming and Escalate</h3>
         <p>When a system cannot reasonably preserve epistemic fidelity, establish sufficient context or resolve a material contradiction, it should stop the affected transformation and escalate rather than manufacture a plausible continuation.</p>
-        <p>Know Your Reality Well Enough to Deviate From It</p>
+        <p>Resolve what is within the local mandate. Escalate changes to the objective, risks outside delegated authority, and actions outside the mandate. Design an escalation path for gaps the usual rules cannot settle. When the same exception keeps recurring, bring cases to the rule owner for review.</p>
+        <h3 id="know-your-reality-well-enough-to-deviate-from-it">Know Your Reality Well Enough to Deviate From It</h3>
         <p>Effective deviation from established practices requires sufficient understanding of the underlying reality, assumptions, constraints and consequences.</p>
         <h3 id="someone-has-to-say-no">Someone Has to Say No</h3>
         <p>A system responsible for integrity must be capable of identifying when an action, conclusion or transformation violates its obligations, even when proceeding would be easier or more agreeable.</p>
+        <p>Before promising work externally, ask who owns it, who can deliver it, whether they have the authority and capacity, and how it will be maintained. Those answers establish whether the commitment has organizational support.</p>
         <h3 id="governance-must-be-auditable">Governance Must Be Auditable</h3>
         <p>Material operations must leave sufficient evidence to assess their conformance with established requirements.</p>
         <p>An assertion that a system followed its instructions is not equivalent to evidence that it did.</p>
+        <p>When a rule changes, record its scope and effective date, review the work in progress that depends on it, and keep the basis of earlier decisions available.</p>
       </section>
       <section aria-labelledby="why-it-matters">
         <h2 id="why-it-matters">10. Why the Discipline May Become Increasingly Important</h2>
         <p>As AI capabilities improve, the ability to execute intellectual and operational work may become increasingly commoditized.</p>
         <p>The relative scarcity may shift toward the ability to establish whether that work is appropriate, justified, reliable and aligned with human intent.</p>
+        <p>When organizations can formulate more credible ideas, they still face finite execution capacity, funding, and time to observe effects. Partner categories that once served as shorthand for reach may need to be checked against local knowledge, available people, and actual ability to deliver. A junior employee may be able to produce a complex proposal before learning how to evaluate its assumptions. The capacity to review and teach the work can become a constraint in its own right.</p>
         <p>Persistent memory, agent orchestration, context compression, skill management and automated auditing are likely candidates for commoditization by AI platform and harness providers.</p>
         <p>Epistemic Operations should not depend on retaining technological ownership of those mechanisms.</p>
         <p>Its value should reside in defining the obligations those mechanisms must satisfy and the methods through which their effectiveness can be assessed.</p>
@@ -251,6 +286,11 @@
         <p>The final question encompasses the integrity of intent, knowledge, reasoning, decisions and actions throughout the undertaking.</p>
         <p>This creates a potential enterprise opportunity extending beyond conventional software testing, model evaluation, observability and agent orchestration.</p>
         <p>Epistemic Operations could provide a methodology through which organizations govern and assess the integrity of increasingly AI-mediated business processes.</p>
+        <p>A useful review starts with the process and data the enterprise has today. Relationships and informal workarounds can explain why the process succeeds, and familiarity can hide its weaknesses. Follow a real commitment across teams. Who provided the evidence, interpreted it, authorized the action, made the promise, and corrected it if evidence changed?</p>
+        <p>Define the minimum defensible evidence that a promised capability is being maintained. For partner training, one example is coverage of the agreed products and a record of recent review. A second test is whether a successor can recover the basis for the work and continue it when the original leader is away.</p>
+        <h3 id="rollout-example">Follow one rollout through the whole operation</h3>
+        <p>Return to the fictional rollout in the opening. A guided demonstration can support a claim that someone completed the task with help. Record that condition and retrieve the current release rule. If an authorized owner permits a limited, staffed trial, Support can invite the site within that scope while independent use remains untested.</p>
+        <p>If staffing falls through, Operations can hold access under the existing mandate. The owner of the customer commitment revises the invitation, and any forecast or schedule that relied on it is reviewed. Keep the original decision and the new evidence. Check the actual access record and the revised commitment. <a href="#core-areas">The seven core areas</a> give different checks on one operation, from the first observation to the correction.</p>
       </section>
       <section aria-labelledby="establishing-evidence">
         <h2 id="establishing-evidence">12. Establishing Evidence</h2>
@@ -274,6 +314,8 @@
         </ul>
         <p>EOS must demonstrate that it improves outcomes rather than merely creating the appearance of rigor.</p>
         <p>Failures and limitations should be documented alongside successes.</p>
+        <p>Specify the claim before testing. A proof of concept can show that something runs. A proof of value needs a defensible result against a comparable way of working. In a fictional test, verify both that the relevant source was read and that the answer preserves the difference between “no staff assigned” and “staffing commitment unconfirmed.” Keep those findings separate and qualify them by the environment and paths exercised.</p>
+        <p>Compare cost per successful task alongside quality. Include human correction, review effort, latency, and infrastructure where measurable. Reserve more expensive review where it contributes evidence that is worth the cost. These are evaluation proposals. The reference framework’s benefits need evidence from actual use.</p>
       </section>
       <section aria-labelledby="professional-objective">
         <h2 id="professional-objective">13. Professional and Strategic Objective</h2>
@@ -289,8 +331,8 @@
           <li>A proposed enterprise Epistemic Operations architecture.</li>
         </ol>
         <p>The reference implementation is intended to demonstrate that an enterprise realization of the discipline deserves investment.</p>
-        <p>The professional ambition is to become a recognizable originator and advocate of this particular formulation of Epistemic Operations and potentially lead its development and adoption within an enterprise technology organization.</p>
-        <p>Widespread adoption, independent implementations and incorporation of its principles into existing AI platforms would not necessarily represent failure. They could represent validation of the underlying proposition.</p>
+        <p>The professional ambition is to develop and advocate for this formulation of Epistemic Operations and demonstrate how it can guide enterprise work. An external case can demonstrate the method while keeping the limits of public information visible. A leadership role that applies the method needs a mandate to investigate and act on problems it uncovers.</p>
+        <p>Independent implementations, adoption of the principles by other platforms, and qualifications earned through demonstrated practice would all be meaningful signs that the discipline can outlast its original implementation and advocates.</p>
       </section>
       <section aria-labelledby="outstanding-questions">
         <h2 id="outstanding-questions">14. Intellectual Honesty and Outstanding Questions</h2>
@@ -299,6 +341,13 @@
         <p>Many individual components have established precedents in epistemology, knowledge management, AI governance, software assurance, context engineering, observability and agentic frameworks.</p>
         <p>The potential differentiation lies in their coherent integration around the integrity of human-AI operations.</p>
         <p>The methodology must remain open to criticism, empirical evaluation and revision.</p>
+        <p>Compare epistemic fidelity with work on lossy compression, information theory, semantics, and philosophy of science. Ask where an existing concept already does the work, where a distinction adds something, and where an attractive formulation fails. Several questions remain open:</p>
+        <ul>
+          <li>How can a transformation preserve intentional ambiguity without changing its effect?</li>
+          <li>When is understanding sufficient for independent judgment, and how can premature closure be detected?</li>
+          <li>Can observation identify what limits an organization’s ability to absorb change, and how would that be measured?</li>
+          <li>Which forms of assurance improve justified action without imposing review delays that outweigh their value?</li>
+        </ul>
       </section>
       <section aria-labelledby="foundational-position">
         <h2 id="foundational-position">15. Foundational Position</h2>
@@ -307,6 +356,7 @@
         <p>EOS is the framework.</p>
         <p>Epistemic integrity is the objective.</p>
         <p>The purpose is not simply to make artificial intelligence more capable. It is to preserve the integrity of human intellectual and operational undertakings as artificial intelligence becomes increasingly capable of participating in them.</p>
+        <p>The need for that integrity predates AI. AI may change the economics of providing it at scale. The discipline should carry its own reasoning forward as it develops: keep the source and its status visible, challenge unsupported conclusions, and preserve the distinctions that explain why a choice was made.</p>
       </section>
     </article>
   </main>
